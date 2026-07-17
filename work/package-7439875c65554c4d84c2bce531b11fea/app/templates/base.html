@@ -1,0 +1,3 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{% block title %}Инвентаризация ИТ{% endblock %}</title><link rel="stylesheet" href="/static/style.css"></head><body>
+<header><a class="brand" href="/">◈ Инвентаризация ИТ</a><nav><a href="/">Дашборд</a><a href="/assets">Оборудование</a><a href="/import">Импорт из 1С</a><a href="/audit">Аудит</a></nav><div class="user">{{ user.username }} · {{ user.role }} <form method="post" action="/logout"><button class="link">Выйти</button></form></div></header>
+<main>{% block content %}{% endblock %}</main>{% block scripts %}{% endblock %}</body></html>
